@@ -10,6 +10,8 @@ Automate clock-ins/outs; since doing it manually sucks
 4. Run shortcut and enter credentials.
 
 # Set Automation
+The shortcut only includes the code that lets you clock in/out.
+
 [Set up automations](https://support.apple.com/en-gb/guide/shortcuts/apdfbdbd7123/ios) so the shortcut runs automatically when you arrive at work. (And leave work)
 
 
