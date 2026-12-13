@@ -1,5 +1,5 @@
 # Muzzy
-Automate clock-ins/outs; since doing it manually everytime sucks
+Automate clock-ins/outs; since doing it manually sucks
 
 <img width="150" alt="image" src="https://github.com/user-attachments/assets/8481fce6-4996-44b2-8451-df97753c3983" />
 
