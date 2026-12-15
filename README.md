@@ -1,7 +1,10 @@
 # Muzzy
 Automate clock-ins/outs; since doing it manually sucks
 
-<img width="150" alt="image" src="https://github.com/user-attachments/assets/8481fce6-4996-44b2-8451-df97753c3983" />
+<img width="150" alt="C9FF9313-F4CF-418A-B9A2-A69AB547AC49_1_105_c" src="https://github.com/user-attachments/assets/f886f578-6da4-4eba-be82-5d56d796d76e" />
+<img width="150" alt="6216EF27-5607-47C5-AFBF-2B55D04388CE_1_201_a" src="https://github.com/user-attachments/assets/dcffc6be-c6a9-4910-9c44-f0819b50ecd3" />
+
+
 
 # Install
 1. Install [Scriptable](https://apps.apple.com/us/app/scriptable/id1405459188).
